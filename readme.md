@@ -2,6 +2,8 @@
 
 > "Your calendar knows your meetings. DayPilot knows your life."
 
+**Try the platform:** https://daypilot-840267766274.us-central1.run.app
+
 **Demo Video:** https://youtu.be/NF6q8QUmsBw?si=tSWPXdPFkXY8iYmR
 
 ![Daypilot screenshot](docs/images/Daypilot_Home_Page.png)
